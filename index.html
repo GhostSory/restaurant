@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Rango</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            
+            <div class="container">
+                <!-- Nom du restaurant -->
+                <a href="" class="navbar-brand fw-bold">Restaurant Rango</a>
+
+                <!-- Bouton burger (visible uniquement sur mobile) -->
+                <button data-bs-toggle="collapse" data-bs-target="#navMenu" class="navbar-toggler">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Liens de navigation -->
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="#home" class="nav-link">Accueil</a></li>
+                        <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">A propos de nous</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+
+                    <!-- Bouton de réservation -->
+                    <a href="#reservation" class="btn btn-dark ms-3 rounded-pill">Réservation</a>
+                </div>
+                
+            </div>
+
+        </nav>
+    </header>
+    <!-- FIN NAVBAR -->
+
+    <main>
+
+        <!-- ========== SECTION HERO ========== -->
+        <section class="d-flex align-items-center text-black text-center min-vh-100" id="home" style="background-image:url(images/hero2.webp); background-size: cover; background-position: center;">
+            <div class="container">
+                <!-- Titre principal -->
+                <h1 class="display-4 fw-bold">Bienvenu au Rango</h1>
+                <!-- Phrase d'accroche -->
+                <p class="lead mb-4">Il n'est pas encore née celui qui fera dansé le tango au Rango.</p>
+                <!-- Bouton d'action vers le menu -->
+                <a href="#menu" class="btn btn-outline-dark btn-lg rounded-pill">Voire nos menus</a>
+            </div>
+        </section>
+        <!-- FIN SECTION HERO -->
+
+        <!-- ========== SECTION MENU ========== -->
+        <section class="py-5" id="menu">
+            <div class="container">
+                <!-- Titre et description -->
+                <h2 class="text-center mb-2">Nos menus</h2>
+                <p class="text-center text-muted mb-5">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laudantium nesciunt dolorum molestiae. Maiores cumque quis incidunt fugiat quas, natus facilis vero soluta ullam tempora, alias quibusdam nihil ut. Laudantium, doloribus!</p>
+
+                <!-- Grille des plats -->
+                <div class="row g-4">
+
+                    <!-- Carte plat 1 -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/plat1.webp" alt="Frites au poulet" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Frites au poulet</h5>
+                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat, odio error, doloribus repellat voluptatem explicabo in ipsam, neque dolores maxime fugit iste aperiam facere dolore officiis eos dolor perspiciatis quod.</p>
+                                <span class="badge bg-dark text-white">1000 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carte plat 2 -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/plat2.webp" alt="Soupe de viande" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Soupe</h5>
+                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat, odio error, doloribus repellat voluptatem explicabo in ipsam, neque dolores maxime fugit iste aperiam facere dolore officiis eos dolor perspiciatis quod.</p>
+                                <span class="badge bg-dark text-white">2500 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carte plat 3 -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/plat3.webp" alt="Crème glacée pour le désert" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Crème glacée</h5>
+                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat, odio error, doloribus repellat voluptatem explicabo in ipsam, neque dolores maxime fugit iste aperiam facere dolore officiis eos dolor perspiciatis quod.</p>
+                                <span class="badge bg-dark text-white">500 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- FIN Grille des plats -->
+
+            </div>
+        </section>
+        <!-- FIN SECTION MENU -->
+
+        <!-- ========== SECTION À PROPOS ========== -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- Colonne image -->
+                    <div class="col-md-6">
+                        <img src="images/personnel.webp" alt="le professionnalisme des employés" class="img-fluid rounded">
+                    </div>
+
+                    <!-- Colonne texte -->
+                    <div class="col-md-6 ps-md-4">
+                        <h2 class="fw-bold mb-3">A propos de nous</h2>
+                        <p class="text-muted lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe laborum voluptate est illo iste ad reprehenderit numquam laboriosam voluptates ex fuga rerum adipisci perferendis velit aperiam repellendus fugiat, consectetur quisquam.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- FIN SECTION À PROPOS -->
+
+        <!-- ========== SECTION RÉSERVATION ========== -->
+        <section id="reservation" class="py-5 bg-light">
+            <div class="container">
+                <!-- Titre et description -->
+                <h2 class="text-center mb-2 text-muted">Réservation</h2>
+                <p class="text-center mb-5 text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam laborum cumque recusandae amet assumenda at temporibus debitis mollitia saepe odio eius, accusantium voluptatem illum corporis molestiae neque voluptas. Repellat, quisquam? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consectetur hic quam, eveniet voluptatem tempore saepe in est corrupti vitae iure commodi enim iste? Labore obcaecati eum tempora voluptate excepturi ratione.</p>
+            
+                <!-- Formulaire centré -->
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <form>
+
+                            <!-- Champ Nom -->
+                            <div class="mb-3">
+                                <label class="form-label">Nom:</label>
+                                <input type="text" class="form-control" placeholder="Entre votre nom">
+                            </div>
+                            
+                            <!-- Champ Prénom -->
+                            <div class="mb-3">
+                                <label class="form-label">Prénom(s):</label>
+                                <input type="text" class="form-control" placeholder="Entre votre prénom(s)">
+                            </div>
+
+                            <!-- Champ Email -->
+                            <div class="mb-3">
+                                <label class="form-label">Email:</label>
+                                <input type="email" class="form-control" placeholder="Entre votre E-mail">
+                            </div>
+
+                            <!-- Champ Nombre de personnes -->
+                            <div class="mb-3">
+                                <label class="form-label">Nombres de personnes</label>
+                                <select class="form-select">
+                                    <option>Choisir le nombre de personnes</option>
+                                    <option>1-2 personnes</option>
+                                    <option>3-5 personnes</option>
+                                    <option>6 et plus</option>
+                                </select>
+                            </div>
+
+                            <!-- Champ Date -->
+                            <div class="mb-3">
+                                <label class="form-label">Date de réservation:</label>
+                                <input type="date" class="form-control">
+                            </div>
+
+                            <!-- Bouton de soumission -->
+                            <button class="btn btn-dark w-100 rounded-pill">Envoyer</button>
+
+                        </form>
+                    </div>
+                </div>
+                <!-- FIN Formulaire -->
+
+            </div>
+        </section>
+        <!-- FIN SECTION RÉSERVATION -->
+
+    </main>
+
+    <!-- ========== FOOTER / CONTACT ========== -->
+    <footer id="contact" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+
+                <!-- Colonne présentation -->
+                <div class="col-md-4">
+                    Le Restaurant Rango, Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem optio enim, amet, impedit expedita, minus consequuntur atque inventore voluptates sequi commodi ex? Commodi fugit iusto expedita ut dicta mollitia explicabo.
+                </div>
+
+                <!-- Colonne liens rapides -->
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3">Suivez-nous</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white text-decoration-none"><i class="ri-facebook-circle-fill"></i> Facebook</a></li>
+                        <li><a href="#menu" class="text-white text-decoration-none"><i class="ri-twitter-line"></i> Twitter</a></li>
+                        <li><a href="#about" class="text-white text-decoration-none"><i class="ri-instagram-line"></i> Instagram</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne contact -->
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3">Contact</h6>
+                    <p class="mb-1">Téléphone : <a href="tel:+2250501070190" class="text-white text-decoration-none">+225 05 01 07 01 90</a></p>
+                    <p class="mb-1">E-mail : <a href="mailto:novatrixci@gmail.com" class="text-white text-decoration-none">novatrixci@gmail.com</a></p>
+                </div>
+
+            </div>
+
+            <!-- Séparateur -->
+            <hr class="border-secondary">
+
+            <!-- Copyright -->
+            <p class="text-center text-white mb-0">&copy; 2026 Restaurant Rango. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <!-- FIN FOOTER -->
+
+</body>
+</html>
